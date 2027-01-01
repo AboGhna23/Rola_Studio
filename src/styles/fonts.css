@@ -1,0 +1,229 @@
+/* ==========================================================================
+   تضمين عائلات خط ثمانية الرسمية الـ 3 والخطوط العربية المدمجة محلياً
+   ========================================================================== */
+
+/* 1. خط ثمانية للعناوين (Thmanyah Serif Display) */
+@font-face {
+  font-family: "Thmanyah Serif Display";
+  src: url("/assets/fonts/thmanyah/thmanyahserifdisplay/thmanyahserifdisplay-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Display";
+  src: url("/assets/fonts/thmanyah/thmanyahserifdisplay/thmanyahserifdisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Display";
+  src: url("/assets/fonts/thmanyah/thmanyahserifdisplay/thmanyahserifdisplay-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Display";
+  src: url("/assets/fonts/thmanyah/thmanyahserifdisplay/thmanyahserifdisplay-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Display";
+  src: url("/assets/fonts/thmanyah/thmanyahserifdisplay/thmanyahserifdisplay-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. خط ثمانية للنصوص (Thmanyah Serif Text) */
+@font-face {
+  font-family: "Thmanyah Serif Text";
+  src: url("/assets/fonts/thmanyah/thmanyahseriftext/thmanyahseriftext-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Text";
+  src: url("/assets/fonts/thmanyah/thmanyahseriftext/thmanyahseriftext-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Text";
+  src: url("/assets/fonts/thmanyah/thmanyahseriftext/thmanyahseriftext-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Text";
+  src: url("/assets/fonts/thmanyah/thmanyahseriftext/thmanyahseriftext-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Serif Text";
+  src: url("/assets/fonts/thmanyah/thmanyahseriftext/thmanyahseriftext-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3. خط ثمانية الرقمي (Thmanyah Sans) */
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("/assets/fonts/thmanyah/thmanyahsans/thmanyahsans-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("/assets/fonts/thmanyah/thmanyahsans/thmanyahsans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("/assets/fonts/thmanyah/thmanyahsans/thmanyahsans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("/assets/fonts/thmanyah/thmanyahsans/thmanyahsans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Thmanyah Sans";
+  src: url("/assets/fonts/thmanyah/thmanyahsans/thmanyahsans-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 4. الخطوط المحلية المدمجة في المشروع */
+@font-face {
+  font-family: "Lyon Arabic Display";
+  src: url("/assets/fonts/lyon-arabic-display-regular.otf") format("opentype"),
+       local("Lyon Arabic Display"), local("LyonArabicDisplay-Regular");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Somar Sans";
+  src: url("/assets/fonts/SomarSans-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Somar Sans";
+  src: url("/assets/fonts/SomarSans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Somar Sans";
+  src: url("/assets/fonts/SomarSans-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Somar Sans";
+  src: url("/assets/fonts/SomarSans-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Basmalah";
+  src: url("/assets/fonts/BasmalahVer01.otf") format("opentype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Masmak";
+  src: url("/assets/fonts/Masmak.otf") format("opentype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tharwat Emara Ruqaa";
+  src: url("/assets/fonts/tharwat-emara-ruqaa.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SF Ruqah Loop";
+  src: url("/assets/fonts/sf-ruqah-loop.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "A Suls";
+  src: url("/assets/fonts/A-Suls-Regular.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 5. الخطوط الخارجية المساندة */
+@font-face {
+  font-family: "29LT Zarid Display";
+  src: local("29LT Zarid Display"),
+       local("29LTZaridDisplay-Regular"),
+       url("https://db.onlinewebfonts.com/t/fd5fc4060a6e4d402fc0c45fad1f852f.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/fd5fc4060a6e4d402fc0c45fad1f852f.woff") format("woff"),
+       url("https://db.onlinewebfonts.com/t/fd5fc4060a6e4d402fc0c45fad1f852f.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Samarqand";
+  src: local("Samarqand"),
+       local("URWSamarkandT"),
+       url("https://db.onlinewebfonts.com/t/2cf05d7ba7a63edde2035e9c9243f2d2.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/2cf05d7ba7a63edde2035e9c9243f2d2.woff") format("woff"),
+       url("https://db.onlinewebfonts.com/t/2cf05d7ba7a63edde2035e9c9243f2d2.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lafeef";
+  src: local("Lafeef"), local("Lafeef-Regular"), local("Lafeef Regular");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ghaith Sans";
+  src: local("Ghaith Sans"), local("GhaithSans-Regular");
+  font-weight: 100 900;
+  font-display: swap;
+}

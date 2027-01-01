@@ -1,0 +1,80 @@
+:root {
+  /* هوية استوديو رولا السماوية والملكية (Rola Studio Sky & Royal Sapphire Theme) */
+  --bg-app: #060d1b;
+  --bg-panel: #0b162c;
+  --bg-card: #10203d;
+  --bg-card-hover: #162b50;
+  --bg-input: #071022;
+  --border-subtle: rgba(147, 197, 253, 0.12);
+  --border-highlight: rgba(56, 189, 248, 0.42);
+  --border-focus: #38bdf8;
+  --accent-primary: #0284c7;
+  --accent-bright: #38bdf8;
+  --accent-sky-soft: #7dd3fc;
+  --accent-royal: #2563eb;
+  --accent-soft: rgba(56, 189, 248, 0.16);
+  --text-main: #f0f7ff;
+  --text-muted: #98b2d1;
+  --text-dim: #607a9c;
+  --radius-lg: 16px;
+  --radius-md: 11px;
+  --radius-sm: 8px;
+  --ui-font: "Thmanyah Sans", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(125, 211, 252, 0.22) transparent;
+}
+
+*::-webkit-scrollbar,
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+  background: transparent;
+}
+
+*::-webkit-scrollbar-track,
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track {
+  background: transparent !important;
+  border: none;
+}
+
+*::-webkit-scrollbar-thumb,
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+  background: rgba(125, 211, 252, 0.2);
+  border-radius: 999px;
+  transition: background 0.2s ease;
+}
+
+*::-webkit-scrollbar-thumb:hover,
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent !important;
+}
+
+html,
+body {
+  min-height: 100%;
+  color-scheme: dark;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--ui-font);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hidden {
+  display: none !important;
+}

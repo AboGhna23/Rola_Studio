@@ -1,0 +1,24 @@
+{
+  "name": "استوديو رولا | Rola Studio",
+  "short_name": "Rola Studio",
+  "description": "استوديو رولا لتصميم المقولات العربية، الأبيات الشعرية، والبطاقات التحريرية الفاخرة بهوية رولا وعبدالغني ودقة Ultra 4K.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070e1c",
+  "theme_color": "#0c172b",
+  "icons": [
+    {
+      "src": "assets/images/rola-sky-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
